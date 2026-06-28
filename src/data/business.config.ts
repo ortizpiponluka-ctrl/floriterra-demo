@@ -89,7 +89,7 @@ export const business = {
   seoKeywords: 'vivero, plantas, Santiago, plantas interior, plantas exterior, cactus, suculentas',
 
   // ── Footer ─────────────────────────────────────────────────
-  footerText: '© 2025 Verde Profundo. Todos los derechos reservados.',
+  footerText: '© 2026 Floriterra Demo · Sitio demostrativo',
   footerTagline:
     'Acercamos la naturaleza a tu hogar con plantas únicas, salud garantizada y atención personalizada.',
 
