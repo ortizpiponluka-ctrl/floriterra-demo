@@ -45,6 +45,8 @@ export const business = {
   aboutTitleItalic: 'para llenar de verde tus espacios.',
   aboutText1:
     'Floriterra es un vivero ubicado en Hijuelas, dedicado al cultivo y selección de plantas para hogares, jardines y proyectos verdes.',
+  aboutText2:
+  'Nuestro objetivo es acercar la naturaleza a cada hogar con plantas de calidad, atención cercana y una experiencia simple para elegir la especie ideal.',
   aboutImage: 'https://images.unsplash.com/photo-1465146344425-f00d5f5c8f07?auto=format&fit=crop&w=900&q=80',
   aboutImageAlt: 'Detalle de planta en vivero',
 
