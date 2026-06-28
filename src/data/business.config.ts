@@ -52,10 +52,10 @@ export const business = {
 
   // Stats about section
   stats: [
-    { value: '2.400+', label: 'Clientes felices' },
-    { value: '180+',   label: 'Especies disponibles' },
-    { value: '15',     label: 'Años de experiencia' },
-    { value: '4.9★',  label: 'Valoración promedio' },
+    { value: 'Amplio', label: 'Catálogo' },
+    { value: 'Atención',   label: 'Personalizada' },
+    { value: 'Asesoría',     label: 'Experta' },
+    { value: 'Entrega',  label: 'A todo Chile' },
   ],
 
   // ── Features (íconos y beneficios) ─────────────────────────
